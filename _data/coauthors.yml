@@ -45,3 +45,55 @@
     url: https://scholar.google.com/citations?user=27OrLa4AAAAJ&hl=en
   - firstname: ["Minsu"]
     url: https://scholar.google.com/citations?user=nBSnn5gAAAAJ&hl=en
+
+"liu":
+  - firstname: ["Ding"]
+    url: https://scholar.google.com/citations?user=PGtHUI0AAAAJ&hl=en
+
+"wang":
+  - firstname: ["Yilin"]
+    url: https://yilinwang.org/
+
+"zhan":
+  - firstname: ["Xiaohang"]
+    url: https://xiaohangzhan.github.io/
+
+"shechtman":
+  - firstname: ["Eli"]
+    url: https://research.adobe.com/person/eli-shechtman/
+
+"lin":
+  - firstname: ["Zhe"]
+    url: https://research.adobe.com/person/zhe-lin/
+
+"amirghodsi":
+  - firstname: ["Sohrab"]
+    url: https://www.linkedin.com/in/sohrab-amirghodsi-a89548a3/
+
+"barnes":
+  - firstname: ["Connelly"]
+    url: https://research.adobe.com/person/connelly-barnes/
+
+"nichols":
+  - firstname: ["Keanu"]
+    url: https://cs-people.bu.edu/kmn5409
+
+"chen":
+  - firstname: ["Zhuoqi"]
+    url: https://github.com/chez0212-code
+
+"plummer":
+  - firstname: ["Bryan A.", "Bryan"]
+    url: https://bryanplummer.com/
+
+"vasu":
+  - firstname: ["Manushree"]
+    url: https://manushree635.github.io/
+
+"kalogeiton":
+  - firstname: ["Vicky"]
+    url: https://vicky.kalogeiton.info/
+
+"margaryan":
+  - firstname: ["Hovhannes"]
+    url: https://ar-ai.org/author/hovhannes-margaryan/
