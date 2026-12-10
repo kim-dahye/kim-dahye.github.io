@@ -28,15 +28,31 @@
           {% else %}
             {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
             {% assign preview_alt = entry.title | strip_html %}
-            {%
-              include figure.liquid
-              loading="lazy"
-              path=entry_path
-              sizes="(min-width: 930px) 280px, (min-width: 576px) calc(33.333vw - 30px), 280px"
-              class="preview z-depth-1 rounded"
-              zoomable=true
-              alt=preview_alt
-            %}
+            {% assign preview_ext = entry.preview | split: '.' | last | downcase %}
+            {% if preview_ext == 'mp4' or preview_ext == 'webm' %}
+              {% assign preview_poster = entry_path | replace: '.mp4', '.jpg' | replace: '.webm', '.jpg' %}
+              <video
+                class="preview z-depth-1 rounded"
+                src="{{ entry_path | relative_url }}"
+                poster="{{ preview_poster | relative_url }}"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-label="{{ preview_alt | escape }}"
+              ></video>
+            {% else %}
+              {%
+                include figure.liquid
+                loading="lazy"
+                path=entry_path
+                sizes="(min-width: 930px) 280px, (min-width: 576px) calc(33.333vw - 30px), 280px"
+                class="preview z-depth-1 rounded"
+                zoomable=true
+                alt=preview_alt
+              %}
+            {% endif %}
           {% endif %}
         </div>
       {% endif %}
